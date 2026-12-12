@@ -1,4 +1,3 @@
-# Gireesh — Cinematic Portfolio
 
 A scroll-driven personal portfolio for a Computer Science student: a cinematic hero, a
 pinned typography chapter that breaks apart like a puzzle, an interactive About Me, a
@@ -75,8 +74,3 @@ Adding a project is one entry in `works.projects` plus an image in `assets/`. Se
   declared image dimensions so nothing shifts as the page loads.
 
 ---
-
-## Credits
-
-3D robots built in [Spline](https://spline.design). Type: Anton, Archivo and Inter via
-Google Fonts. Everything else is hand-written for this site.
